@@ -1,0 +1,6 @@
+{
+  "name": "Student Profile Management System",
+  "description": "A student register supporting adding, viewing, editing, deleting, and searching student profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
